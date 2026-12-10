@@ -5,3 +5,4 @@ __pycache__/
 # model files stay out of git
 models/
 *.safetensors
+weights/
