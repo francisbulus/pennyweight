@@ -1,1 +1,20 @@
+## Pennyweight
+
+**pen·ny·weight** /ˈpɛn.iˌweɪt/ *noun* (abbr. **dwt**)
+A unit of mass in the troy system, equal to 24 grains or 1/20 of a troy ounce (about 1.555 grams). Used for precious metals.
+
 A penny for your thoughts, or weights.
+
+## What this is
+
+An inference engine that I'm building to measure, understand and experiment with the cost of running models.
+
+## Why I'm building it
+
+If intelligence becomes commoditised, there is still the question of how cheaply and on what hardware we can deliver it. I assume that there is some difference between what it costs us to run models today and what it actually needs to cost.
+
+I want to understand how large that difference (if any) is, what it is made up of, and whether something meaningful can be done about it. There's only so far I can get by reasoning alone about how these systems should behave.
+
+## The question
+
+Given a model and a piece of hardware, how much of the cost of inference is unavoidable, and how much is a consequence of how we've chosen to run the model?
