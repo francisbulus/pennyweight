@@ -11,7 +11,7 @@ An inference engine that I'm building to measure, understand and experiment with
 
 ## Why I'm building it
 
-If intelligence becomes commoditised, there is still the question of how cheaply and on what hardware we can deliver it. I assume that there is some difference between what it costs us to run models today and what it actually needs to cost.
+As intelligence becomes commoditised, there is still the question of how cheaply and on what hardware we can deliver it. I assume that there is some difference between what it costs us to run models today and what it actually needs to cost.
 
 I want to understand how large that difference (if any) is, what it is made up of, and whether something meaningful can be done about it. There's only so far I can get by reasoning alone about how these systems should behave.
 
