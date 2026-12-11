@@ -21,4 +21,4 @@ Given a model, a piece of hardware and a workload, how much of the cost of infer
 
 ## What I measure
 
-I don't know yet which units are the right ones for this. The usual ones might be enough, or they might hide the part I care about (theoretical floor vs. what it actually costs to run). For now, I'll start with tokens per second for a single request and for the whole batch, dollars per million tokens, and joules per token, and see.
+I don't know yet which units are the right ones for this. The usual ones might be enough, or they might hide the gap the question above is about. For now, I'll start with tokens per second for a single request and for the whole batch, dollars per million tokens, and joules per token, and see.
