@@ -17,7 +17,7 @@ I want to understand how large that difference (if any) is, what it is made up o
 
 ## The question
 
-Given a model and a piece of hardware, how much of the cost of inference is unavoidable, and how much is a consequence of how we've chosen to run the model?
+Given a model, a piece of hardware and a workload, how much of the cost of inference is unavoidable, and how much is a consequence of how we've chosen to run the model?
 
 ## What I measure
 
