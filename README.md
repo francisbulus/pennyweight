@@ -21,4 +21,4 @@ Given a model and a piece of hardware, how much of the cost of inference is unav
 
 ## What I measure
 
-I don't know yet which units are the right ones for this. The usual ones might be enough or they might hide the part I care about: the gap between a theoretical floor and practical applications. For now, I'll start with tokens per second, dollars per million tokens and joules per token, and see.
+I don't know yet which units are the right ones for this. The usual ones might be enough, or they might hide the part I care about (theoretical floor vs. what it actually costs to run). For now, I'll start with tokens per second for a single request and for the whole batch, dollars per million tokens, and joules per token, and see.
