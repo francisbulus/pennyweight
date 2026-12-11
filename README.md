@@ -3,7 +3,7 @@
 **pen·ny·weight** /ˈpɛn.iˌweɪt/ *noun* (abbr. **dwt**)
 A unit of mass in the troy system, equal to 24 grains or 1/20 of a troy ounce (about 1.555 grams). Used for precious metals.
 
-A penny for your thoughts, or weights.
+*A penny for your thoughts, or weights.*
 
 ## What this is
 
